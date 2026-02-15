@@ -1,0 +1,1 @@
+// This file is deleted. Application entry point is index.tsx
